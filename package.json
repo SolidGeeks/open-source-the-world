@@ -10,6 +10,6 @@
     "test": "node --test tests/smoke.test.mjs"
   },
   "devDependencies": {
-    "playwright": "^1.49.0"
+    "playwright": "^1.65.1"
   }
 }
